@@ -26,7 +26,7 @@
 
 ## Overview
 
-[Pocketly Website][site-link] is the showcase and download page for [Pocketly][web-link] and [Pocketly for Android][android-link]. It is a single static page — plain HTML, CSS, and JavaScript with no framework and no build step — styled in a dark, gold-accented theme inspired by [stockfishchess.org][stockfish-link].
+[Pocketly Website][site-link] is the showcase and download page for [Pocketly][web-link] and [Pocketly for Android][android-link]. It is a single static page — plain HTML, CSS, and JavaScript with no framework and no build step — styled in a deep emerald theme with warm gold accents, bento layouts, and editorial serif highlights.
 
 It explains both versions of the app side by side:
 
@@ -35,7 +35,7 @@ It explains both versions of the app side by side:
 
 ## What the site includes
 
-- **Hero** with a browser + phone mockup drawn in pure CSS, key stats, and quick links to the web app and GitHub.
+- **Hero** with a split editorial layout, a CSS-built unit-price verdict card, floating privacy and smart-cart cards, quick links to the web app and GitHub, plus a stats strip.
 - **How it works** — enter the offer, Pocketly does the math, get a clear verdict.
 - **Platforms** — cards for the web and Android versions, plus a feature comparison table.
 - **13 money tools** — a summary card for every calculator in the app.
@@ -59,7 +59,7 @@ Open `index.html` in a browser, or serve the folder with any static server:
 python -m http.server 8124 --bind 127.0.0.1
 ```
 
-Then open <http://127.0.0.1:8124/index.html>. No build step or dependencies are needed; the Inter and Plus Jakarta Sans fonts load from Google Fonts when online and fall back to system fonts otherwise.
+Then open <http://127.0.0.1:8124/index.html>. No build step or dependencies are needed; the Instrument Serif, Inter, and Plus Jakarta Sans fonts load from Google Fonts when online and fall back to system fonts otherwise.
 
 ## Deploy
 
@@ -69,12 +69,10 @@ The workflow in `.github/workflows/deploy-pages.yml` deploys the repository root
 
 - [Pocketly web app][web-link] — source and live site of the installable web app.
 - [Pocketly for Android][android-link] — source and APK builds of the Capacitor-packaged Android app.
-- [stockfishchess.org][stockfish-link] — design inspiration for the layout and tone.
 
 [site-link]:          https://19sh0190-ux.github.io/pocketly-website/
 [web-link]:           https://github.com/19sh0190-ux/pocketly
 [android-link]:       https://github.com/19sh0190-ux/pocketly-android
-[stockfish-link]:     https://stockfishchess.org/
 [issue-link]:         https://github.com/19sh0190-ux/pocketly-website/issues
 [platforms-link]:     #platforms
 [files-link]:         #files

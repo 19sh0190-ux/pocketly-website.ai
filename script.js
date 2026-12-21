@@ -5,6 +5,14 @@
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 
+  /* ---------- Header on scroll ---------- */
+  const header = document.getElementById("siteHeader");
+  if (header) {
+    const updateHeader = () => header.classList.toggle("scrolled", window.scrollY > 12);
+    updateHeader();
+    window.addEventListener("scroll", updateHeader, { passive: true });
+  }
+
   /* ---------- Mobile navigation ---------- */
   const navToggle = document.getElementById("navToggle");
   const siteNav = document.getElementById("siteNav");
