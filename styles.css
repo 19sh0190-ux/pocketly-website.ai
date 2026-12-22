@@ -215,6 +215,12 @@ code {
   transform: translateY(-1px);
   box-shadow: 0 12px 28px rgba(212, 175, 55, .3), inset 0 1px rgba(255, 255, 255, .45);
 }
+.site-nav > a.nav-ai { color: var(--gold-soft); border-color: rgba(212, 175, 55, .36); background: rgba(212, 175, 55, .07); }
+.site-nav > a.nav-ai:hover { color: var(--gold); border-color: rgba(212, 175, 55, .55); background: rgba(212, 175, 55, .13); }
+.site-nav > a.nav-ai + .nav-github { margin-left: 0; }
+.btn-ai { color: #171204; border-color: #d4af37; background: linear-gradient(135deg, #f4d675, #d4af37); box-shadow: 0 10px 26px rgba(212, 175, 55, .22); }
+.btn-ai:hover { color: #171204; filter: brightness(1.05); transform: translateY(-1px); }
+.btn-ai:hover svg { transform: none; }
 
 .nav-toggle {
   display: none;
